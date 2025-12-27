@@ -1,0 +1,13 @@
+// Prefixed strings test
+
+// Hex string
+hash 0x"DEADBEEF"
+
+// Binary string
+flags 0b"10101010"
+
+// Octal permissions
+permissions 0o"755"
+
+// Named attributes
+data encoding=0x"48656C6C6F" raw=0b"11110000"

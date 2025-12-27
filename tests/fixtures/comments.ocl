@@ -1,0 +1,16 @@
+// This is a line comment
+package "myapp"
+
+// Another comment
+server "production" // inline comment after element
+
+/- ignored_element "this is completely ignored"
+
+visible_element "this is visible"
+
+/- ignored_with_children {
+    also_ignored
+    and_this_too
+}
+
+another_visible "after node comment"

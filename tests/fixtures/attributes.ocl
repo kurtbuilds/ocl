@@ -1,0 +1,10 @@
+// Positional attributes
+package "myapp"
+server "production" 8080
+
+// Named attributes
+config name="myapp" version="1.0.0"
+database host="localhost" port=5432 ssl=true
+
+// Mixed positional and named
+dependency "tokio" version="1.0" features=["full"]

@@ -1,0 +1,21 @@
+// Decimal numbers
+port 8080
+count 42
+negative -100
+float 3.14159
+
+// Hex numbers
+color 0xFF5500
+mask 0xDEADBEEF
+
+// Octal numbers
+permissions 0o755
+mode 0o644
+
+// Binary numbers
+flags 0b1010_1100
+bits 0b11110000
+
+// Numbers with underscores
+large 1_000_000
+hex_large 0xFF_FF_FF

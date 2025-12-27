@@ -1,0 +1,14 @@
+// Special values test
+
+// Null value
+empty #null
+
+// Infinity
+positive_inf #inf
+negative_inf #-inf
+
+// Not a number
+not_a_number #nan
+
+// Mixed with other values
+config enabled=true limit=#inf fallback=#null

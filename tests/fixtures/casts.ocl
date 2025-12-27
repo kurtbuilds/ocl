@@ -1,0 +1,12 @@
+// Cast/tagged values
+event date`2025-12-25`
+schedule time`14:30:00`
+timestamp datetime`2025-12-25T14:30:00Z`
+
+// Multiple casts
+appointment start=date`2025-01-01` end=date`2025-12-31`
+
+// Cast in nested element
+calendar {
+    event "meeting" when=datetime`2025-06-15T10:00:00`
+}

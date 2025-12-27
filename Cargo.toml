@@ -1,0 +1,20 @@
+[package]
+name = "ocl"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+members = [".", "ocl-derive"]
+
+[dependencies]
+winnow = "0.7"
+miette = { version = "7.0", features = ["fancy"] }
+thiserror = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+ocl-derive = { path = "./ocl-derive", optional = true }
+
+[features]
+default = ["derive"]
+derive = ["dep:ocl-derive"]
+
+[dev-dependencies]

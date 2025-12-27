@@ -1,0 +1,21 @@
+// Path-like identifiers test
+
+// Paths with /
+path/to/file "exists"
+
+// Home directory
+~/.config/app "user config"
+
+// Glob patterns
+*.txt "all text files"
+src/**/*.rs "all rust files"
+
+// Mixed
+~/projects/*/src "glob in home"
+
+// Element name with path, followed by comment
+some/path "value" // this is a comment
+another/element "test" // another comment
+
+// Path ending before comment
+my/path "test"// comment without space

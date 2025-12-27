@@ -1,0 +1,20 @@
+// Nested children
+package "myapp" {
+    dependency "tokio" version="1.0"
+    dependency "serde" version="1.0"
+
+    build {
+        target "x86_64-unknown-linux-gnu"
+        profile "release"
+    }
+}
+
+server "production" {
+    port 8080
+    host "0.0.0.0"
+
+    tls {
+        cert "/etc/ssl/cert.pem"
+        key "/etc/ssl/key.pem"
+    }
+}

@@ -1,0 +1,21 @@
+// Multiline strings test
+scripts {
+    // Regular multiline string with dedenting
+    message """
+        hello
+        world
+        """
+
+    // Raw multiline string - no escape processing
+    build #"""
+        echo "foo"
+        node -c "console.log('hello, world!');"
+        echo "foo" > some-file.txt
+        """#
+
+    // Multiline with escape sequences
+    escaped """
+        line1\nline2
+        tab\there
+        """
+}
